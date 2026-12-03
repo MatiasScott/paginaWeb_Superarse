@@ -7,27 +7,16 @@
 
     // 1. ESTRUCTURA DE OBJETOS CON FECHAS DE VIGENCIA
     var todasLasPublicaciones = [
-       //N4
+       
+       //N
       {
-        src: APP.asset("assets/img/content/noticias/noticiasheader/Carreras_Hibridas.png"),
-        inicio: "2026-11-04",
-        fin: "2026-11-14" // ACTIVO HOY
-      },
-       //N3
-      {
-        src: APP.asset("assets/img/content/noticias/noticiasheader/matriculas_abiertas.png"),
-        inicio: "2026-11-04",
-        fin: "2026-11-14" // ACTIVO HOY
-      },
-      //N2
-      {
-        src: APP.asset("assets/img/content/noticias/noticiasheader/Banner-Matriculas-Ordinarias.jpg"),
-        inicio: "2026-11-04",
-        fin: "2026-11-14" // ACTIVO HOY
-      },
+        src: APP.asset("assets/img/content/noticias/noticiasheader/Banner_2.png"),
+        inicio: "2026-06-12",
+        fin: "2027-04-01" // ACTIVO HOY
+      },    
      //N1
      {
-        src: APP.asset("assets/img/content/noticias/noticiasheader/Prueba1.jpg"),
+        src: APP.asset("assets/img/content/noticias/noticiasheader/Banner_1.png"),
         inicio: "2026-06-12", // ACTIVO HOY
         fin: "2040-12-31" 
       }

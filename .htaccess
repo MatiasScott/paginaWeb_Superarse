@@ -1,5 +1,10 @@
 RewriteEngine On
 
+# Evita que la configuración del proyecto sea accesible desde el navegador.
+<FilesMatch "^\.env(?:\..*)?$">
+    Require all denied
+</FilesMatch>
+
 # Las rutas de la aplicacion se administran en routes/web.php y routes/documents.php.
 DirectoryIndex index.html
 
