@@ -24,7 +24,7 @@
         siguiente.classList.add("active");
         indiceActual = siguienteIndice;
       }, 850);
-    }, 4500);
+    }, 2500);
   });
 
   var grid = document.getElementById("noticias-grid");
@@ -33,7 +33,7 @@
 
   if (!grid || !paginacion) return;
 
-  var NOTICIAS_POR_PAGINA = 8;
+  var NOTICIAS_POR_PAGINA = 12;
   var tarjetas = Array.prototype.slice.call(grid.querySelectorAll(".noticia-card"));
   var tarjetasFiltradas = tarjetas;
   var paginaActual = 1;
