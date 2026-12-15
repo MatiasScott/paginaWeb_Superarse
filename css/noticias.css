@@ -59,8 +59,43 @@
     transition: 0.4s;
 }
 
-.noticia-card:hover .noticia-img-box img {
+.noticia-card:hover .noticia-img-box > img {
     transform: scale(1.1);
+}
+
+.noticia-carousel .carousel-item img {
+    border-radius: 10px 10px 0 0;
+}
+
+.noticia-carousel .carousel-inner {
+    position: relative;
+    overflow: hidden;
+}
+
+.noticia-carousel .carousel-item {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    margin: 0;
+    float: none;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.noticia-carousel .carousel-item.active,
+.noticia-carousel .carousel-item.is-next {
+    z-index: 1;
+    opacity: 1;
+}
+
+.noticia-carousel .carousel-item.active {
+    position: relative;
+}
+
+.noticia-carousel .carousel-item.is-leaving {
+    z-index: 2;
+    opacity: 0;
 }
 
 /* ==========================================

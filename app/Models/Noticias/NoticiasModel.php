@@ -17,7 +17,7 @@ final class NoticiasModel
     }
 
     /**
-     * @return array<int, array{titulo: string, fecha: string, resumen: string, imagen: string, enlace: string}>
+     * @return array<int, array{titulo: string, fecha: string, resumen: string, enlace: string, imagen?: string, imagenes?: array<int, string>}>
      */
     public function noticias(): array
     {
@@ -27,7 +27,10 @@ final class NoticiasModel
                 'titulo' => 'Matriculas Ordinarias PAO Noviembre 2026- Abril 2027',
                 'fecha' => '2026-11-04',
                 'resumen' => 'Matriculas ordinarias para el periodo académico noviembre 2026 - abril 2027, del 26 de octubre al 13 de noviembre del 2026, para estudiantes antiguos y nuevos.',
-                'imagen' => asset('assets/img/content/noticias/P-Matriculas-Ordinarias.jpg'),
+                'imagenes' => [
+                    asset('assets/img/content/noticias/P-Matriculas-Ordinarias.jpg'),
+                    asset('assets/img/content/noticias/Seminario_noticia.jpg'),
+                ],
                 'enlace' => asset('assets/img/content/noticias/P-Matriculas-Ordinarias.jpg'),
             ],
             [

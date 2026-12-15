@@ -19,8 +19,10 @@ usort($noticias, static function (array $a, array $b): int {
 
 $meses = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 
-/** @param array{imagen: string, titulo: string, resumen: string, enlace: string} $item */
+/** @param array{titulo: string, fecha: string, resumen: string, enlace: string, imagen?: string, imagenes?: array<int, string>} $item */
 $renderCard = static function (array $item) use ($escape, $meses): string {
+    static $carouselIndex = 0;
+
     $fecha = $item['fecha'];
     if ($fecha !== '' && preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $fecha, $partes) === 1) {
         $fechaLegible = $partes[3] . ' de ' . $meses[(int) $partes[2] - 1] . ' del ' . $partes[1];
@@ -33,9 +35,33 @@ $renderCard = static function (array $item) use ($escape, $meses): string {
         ? ' target="_blank" rel="noopener"'
         : '';
 
+    $imagenes = $item['imagenes'] ?? (isset($item['imagen']) ? [$item['imagen']] : []);
+    $imagenes = array_values(array_filter($imagenes, static fn (string $imagen): bool => $imagen !== ''));
+
+    if (count($imagenes) > 1) {
+        $carouselIndex++;
+        $carouselId = 'noticia-carousel-' . $carouselIndex;
+        $carrusel = '<div id="' . $carouselId . '" class="noticia-carousel">'
+            . '<div class="carousel-inner">';
+
+        foreach ($imagenes as $indice => $imagen) {
+            $clase = $indice === 0 ? ' active' : '';
+            $carrusel .= '<div class="carousel-item' . $clase . '">'
+                . '<img src="' . $escape($imagen) . '" alt="' . $escape($item['titulo']) . ' - imagen ' . ($indice + 1) . '">'
+                . '</div>';
+        }
+
+        $carrusel .= '</div></div>';
+    } elseif ($imagenes !== []) {
+        $imagen = $imagenes[0];
+        $carrusel = '<img src="' . $escape($imagen) . '" alt="' . $escape($item['titulo']) . '">';
+    } else {
+        $carrusel = '';
+    }
+
     return '<div class="noticia-card" data-busqueda="' . $escape($busqueda) . '">'
         . '<div class="noticia-img-box">'
-        . '<img src="' . $escape($item['imagen']) . '" alt="' . $escape($item['titulo']) . '">'
+        . $carrusel
         . '</div>'
         . '<div class="noticia-body">'
         . '<span class="noticia-fecha"><i class="far fa-calendar-alt mr-1"></i> ' . $escape($fechaLegible) . '</span>'

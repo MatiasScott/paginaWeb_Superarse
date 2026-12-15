@@ -1,5 +1,32 @@
 // Paginación y buscador de la sección Noticias (trabaja sobre el HTML renderizado en el servidor)
 (function () {
+  var carruseles = Array.prototype.slice.call(document.querySelectorAll(".noticia-carousel"));
+  carruseles.forEach(function (carrusel) {
+    var items = Array.prototype.slice.call(carrusel.querySelectorAll(".carousel-item"));
+    if (items.length < 2) return;
+
+    var indiceActual = 0;
+    items.forEach(function (item, indice) {
+      item.classList.toggle("active", indice === 0);
+    });
+
+    window.setInterval(function () {
+      var actual = items[indiceActual];
+      var siguienteIndice = (indiceActual + 1) % items.length;
+      var siguiente = items[siguienteIndice];
+
+      actual.classList.add("is-leaving");
+      siguiente.classList.add("is-next");
+
+      window.setTimeout(function () {
+        actual.classList.remove("active", "is-leaving");
+        siguiente.classList.remove("is-next");
+        siguiente.classList.add("active");
+        indiceActual = siguienteIndice;
+      }, 850);
+    }, 4500);
+  });
+
   var grid = document.getElementById("noticias-grid");
   var paginacion = document.getElementById("paginacionNoticias");
   var buscador = document.getElementById("buscadorNoticias");
