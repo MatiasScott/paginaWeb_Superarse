@@ -15,7 +15,7 @@ ob_start();
     .logo-superior-izq {
         position: absolute;
         top: 25px;
-        left: 100px;
+        left: 50px;
         max-width: 180px;
         height: auto;
         z-index: 10;
