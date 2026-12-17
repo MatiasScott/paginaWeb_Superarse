@@ -1,4 +1,14 @@
 <?php
+declare(strict_types=1);
+
+/**
+ * @var string $schoolUrl
+ * @var string $logo
+ * @var string $kicker
+ * @var string $schoolIcon
+ * @var string $schoolBadge
+ * @var array<int, array{slug: string, imagePath: string, title: string}> $careers
+ */
 
 declare(strict_types=1);
 // MVC Oferta Académica - ECSOS (Escuela de Construcción y Extracción Sostenible)
