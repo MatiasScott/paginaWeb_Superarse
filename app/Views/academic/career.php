@@ -293,6 +293,7 @@ $escape = static function (string $value): string {
     <script src="<?= asset('lib/owlcarousel/owl.carousel.min.js') ?>"></script>
     <script src="<?= asset('lib/isotope/isotope.pkgd.min.js') ?>"></script>
     <script src="<?= asset('lib/lightbox/js/lightbox.min.js') ?>"></script>
+    <script src="<?= asset('js/moduls/logo-temporal.js') ?>"></script>
     <script src="<?= asset('js/moduls/header.js') ?>"></script>
     <script src="<?= asset('js/moduls/footer.js') ?>"></script>
     <script src="<?= asset('js/main.js') ?>"></script>

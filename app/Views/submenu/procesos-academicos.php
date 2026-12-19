@@ -4,6 +4,16 @@ declare(strict_types=1);
 
 // MVC SubMenu - Procesos Académicos
 
+/** @var string $kicker */
+/** @var string $title */
+/** @var string $genially */
+/** @var array<int, array{titulo: string, enlace: string}> $calendarios */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$genially = $genially ?? '';
+$calendarios = $calendarios ?? [];
+
 $escape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 
 ob_start();
@@ -45,7 +55,7 @@ ob_start();
 <div class="container-fluid py-5">
     <div class="container container-wide">
         <div class="row justify-content-center">
-            <div class="col-lg-15 col-md-12">
+            <div class="col-lg-12 col-md-12">
 
                 <div class="codigo-card p-4 p-md-5 shadow-sm" style="border-radius: 15px; background: #fff; border-top: 5px solid #003366;">
 
@@ -71,7 +81,7 @@ ob_start();
                             <?php foreach ($calendarios as $item): ?>
                                 <li class="list-group-item d-flex flex-column flex-md-row justify-content-between align-items-center border shadow-sm mb-3 rounded p-3">
                                     <span class="font-weight-bold mb-2 mb-md-0 text-dark"><?= $escape($item['titulo']) ?></span>
-                                    <a href="<?= $escape(url($item['enlace'])) ?>" target="_blank" class="btn btn-info rounded-pill px-4 shadow-sm">
+                                    <a href="<?= $escape(url($item['enlace'])) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-info rounded-pill px-4 shadow-sm">
                                         <i class="fa fa-file-pdf mr-2"></i> Ver PDF
                                     </a>
                                 </li>

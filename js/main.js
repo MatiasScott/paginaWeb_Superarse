@@ -271,7 +271,7 @@ function generarHeader() {
   let mainNavHtml = `
     <nav class="navbar navbar-expand-lg bg-light navbar-light py-2 py-lg-0 px-3 fixed-top custom-nav-responsive" style="z-index: 1020">
         <a href="${APP.url('')}" class="navbar-brand">
-            <img src="${APP.asset('assets/img/content/logo/superarse_gris.png')}" alt="logo" style="height: 45px; width: auto;" />
+            <img src="${obtenerLogoPrincipal()}" alt="logo" style="height: 45px; width: auto;" />
         </a>
         
         <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#mainNavbarCollapse">
@@ -858,7 +858,7 @@ function generarFooter() {
                 
                 <div class="d-flex justify-content-center mt-4 ">
                     ${footerData.info.redes.map((red) => `
-                        <a class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px" href="${red.enlace}">
+                        <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px" href="${red.enlace}">
                             <i class="${red.icono}"></i>
                         </a>
                     `).join("")}
@@ -869,7 +869,7 @@ function generarFooter() {
                 <h3 class="text-primary mb-4">${footerData.contacto.titulo}</h3>
                 ${footerData.contacto.elementos.map((el) => `
                     <div class="d-flex">
-                        <h4 class="fa ${el.icono} text-primary"></h4>
+                        <h4 class="fa ${el.icono} text-white"></h4>
                         <div class="pl-3">
                             <h5 class="text-white">${el.titulo}</h5>
                             <p>${el.texto}</p>

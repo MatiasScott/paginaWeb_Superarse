@@ -6,6 +6,18 @@ declare(strict_types=1);
 // Tab "Evaluación Docente" (intro), visor PDF (reutiliza talenHumano-pdfs.js) y
 // tab "Mejores Evaluados" con 3 periodos renderizados server-side (show/hide sin clonar).
 
+/** @var string $kicker */
+/** @var array<int, array{aria: string, id: string, etiqueta: string}> $tabs */
+/** @var array<int, array{encabezado: string, items: array<int, array{pdfSrc: string, canvasId: string, label: string}>}> $pdfGruposReglamento */
+/** @var array<int, array{encabezado: string, items: array<int, array{pdfSrc: string, canvasId: string, label: string}>}> $pdfGruposProcedimiento */
+/** @var array<int, array{periodo: string, id: string, docentes: array<int, array{large: string, thumb: string, nombre: string, size: int}>}> $periodos */
+
+$kicker = $kicker ?? '';
+$tabs = $tabs ?? [];
+$pdfGruposReglamento = $pdfGruposReglamento ?? [];
+$pdfGruposProcedimiento = $pdfGruposProcedimiento ?? [];
+$periodos = $periodos ?? [];
+
 $title = 'Evaluación Docente';
 $bootstrap5Css = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css';
 $extraScripts = [

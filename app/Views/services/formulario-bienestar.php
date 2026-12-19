@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+/** @var \App\Models\Services\FormularioBienestarModel $model */
+
 $periodos      = $model->periodos();
 $carreras      = $model->carreras();
 $niveles       = $model->niveles();

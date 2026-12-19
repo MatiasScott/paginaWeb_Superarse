@@ -22,6 +22,38 @@ final class NoticiasModel
     public function noticias(): array
     {
         return [
+              [
+                'titulo' => 'Aniversario Instituto Superarse',
+                'fecha' => '2026-12-19',
+                'resumen' => 'El Instituto Superarse celebra cada 19 de diciembre su aniversario, conmemorando años de excelencia académica y compromiso con la educación. Este día es una oportunidad para reflexionar sobre nuestros logros, fortalecer nuestra comunidad educativa y renovar nuestro compromiso con la formación integral de nuestros estudiantes.',
+                'imagenes' => [
+                    asset('assets/img/content/noticias/Aniversario.jpg'),
+                ],
+                'enlace' => asset('assets/img/content/noticias/Aniversario.jpg'),
+            ],
+              [
+                'titulo' => 'Reunión de la RIESTT',
+                'fecha' => '2026-12-19',
+                'resumen' => 'El Instituto Superarse fue sede de la reunión de la Red Institutcional de Educación Superior Técnica y Tecnológica (RIESTT), un espacio de colaboración y fortalecimiento académico. Durante este encuentro, se abordaron temas clave para el desarrollo de la educación superior en el país, promoviendo la innovación y la excelencia educativa.',
+                'imagenes' => [
+                    asset('assets/img/content/noticias/Riest-Evento-1.jpg'),
+                ],
+                'enlace' => asset('assets/img/content/noticias/Riest-Evento-1.jpg'),
+            ],
+             [
+                'titulo' => 'Novenas comunidad Superarse',
+                'fecha' => '2026-12-18',
+                'resumen' => '¡Celebremos juntos la alegría de la Navidad! Invitamos a toda nuestra comunidad Superarse a participar en nuestras novenas navideñas, un espacio lleno de tradición, unión y espíritu festivo.',
+                'imagenes' => [
+                    asset('assets/img/content/noticias/Plantilla-Novena-1.png'),
+                    asset('assets/img/content/noticias/Plantilla-Novena-2.png'),
+                    asset('assets/img/content/noticias/Plantilla-Novena-3.png'),
+                    asset('assets/img/content/noticias/Plantilla-Novena-4.png'),
+                    asset('assets/img/content/noticias/Plantilla-Novena-5.png'),
+                ],
+                'enlace' => asset('assets/img/content/noticias/Plantilla-Novena-1.png'),
+            ],
+            
             [
                 'titulo' => 'Súmate a ayudar en Esmeraldas y Manabí',
                 'fecha' => '2026-12-11',
@@ -29,16 +61,7 @@ final class NoticiasModel
                 'imagen' => asset('assets/img/content/noticias/Ayuda-Esmeraldas-Manabi.jpeg'),
                 'enlace' => asset('assets/img/content/noticias/Ayuda-Esmeraldas-Manabi.jpeg'),
             ], 
-            [
-                'titulo' => 'Matriculas Ordinarias PAO Noviembre 2026- Abril 2027',
-                'fecha' => '2026-11-04',
-                'resumen' => 'Matriculas ordinarias para el periodo académico noviembre 2026 - abril 2027, del 26 de octubre al 13 de noviembre del 2026, para estudiantes antiguos y nuevos.',
-                'imagenes' => [
-                    asset('assets/img/content/noticias/P-Matriculas-Ordinarias.jpg'),
-                    asset('assets/img/content/noticias/Seminario_noticia.jpg'),
-                ],
-                'enlace' => asset('assets/img/content/noticias/P-Matriculas-Ordinarias.jpg'),
-            ],
+           
             [
                 'titulo' => '1ER SEMINARIO DE SEGURIDAD SALUD Y PREVENCIÓN DE RIESGOS',
                 'fecha' => '2026-09-02',

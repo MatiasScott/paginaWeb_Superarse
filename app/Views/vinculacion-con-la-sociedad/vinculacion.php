@@ -2,6 +2,15 @@
 
 declare(strict_types=1);
 
+/** @var string $kicker */
+/** @var string $title */
+/** @var array<int, array{id: string, icono: string, titulo: string, contenidoHtml: string}> $areas */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$areas = $areas ?? [];
+
+
 // MVC Institution - Vinculación con la Sociedad
 $headerText = 'Instituto Superior Tecnológico Superarse';
 

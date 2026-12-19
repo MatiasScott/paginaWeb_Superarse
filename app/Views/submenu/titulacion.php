@@ -4,6 +4,23 @@ declare(strict_types=1);
 
 // MVC SubMenu - Titulación
 
+/** @var string $kicker */
+/** @var array<int, string> $graduados */
+/**
+ * @var array<int, array{
+ *     title: string,
+ *     description: string,
+ *     link?: string,
+ *     buttonIcon?: string,
+ *     buttonText?: string,
+ *     buttons?: array<int, array{link: string, buttonIcon: string, buttonText: string}>
+ * }> $secciones
+ */
+
+$kicker = $kicker ?? '';
+$graduados = $graduados ?? [];
+$secciones = $secciones ?? [];
+
 $title = 'Proceso de Titulación';
 $extraScripts = [
     asset('js/moduls/BienestarEstudiantil/CarruselBienestar.js'),

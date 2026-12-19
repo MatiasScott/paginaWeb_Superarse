@@ -45,6 +45,7 @@ $bootstrap5Css = $bootstrap5Css ?? '';
 <script src="<?= asset('lib/owlcarousel/owl.carousel.min.js') ?>"></script>
 <script src="<?= asset('lib/isotope/isotope.pkgd.min.js') ?>"></script>
 <script src="<?= asset('lib/lightbox/js/lightbox.min.js') ?>"></script>
+<script src="<?= asset('js/moduls/logo-temporal.js') ?>"></script>
 <script src="<?= asset('js/app/layout/header/headerData.js') ?>"></script>
 <script src="<?= asset('js/app/layout/footer/footerData.js') ?>"></script>
 <script src="<?= asset('js/app/layout/header/headerRenderer.js') ?>"></script>

@@ -1,5 +1,10 @@
 <?php
 declare(strict_types=1);
+
+/** @var string $periodoActual */
+
+$periodoActual = $periodoActual ?? '';
+
 // Vista MVC - Solicitud de Tercera Matrícula (idéntica al formato legacy)
 $title = 'Solicitud de Tercera Matrícula';
 ?>

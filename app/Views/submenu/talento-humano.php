@@ -2,6 +2,34 @@
 
 declare(strict_types=1);
 
+/** @var string $kicker */
+/** @var array<int, array{aria: string, id: string, etiqueta: string}> $tabs */
+/** @var array<int, array{imagen: string, title: string, descripcion: string, modal: string, boton: string, pdfSrc?: string}> $procesoSeleccion */
+/** @var array<int, array{src: string, alt: string, estilo: string}> $vacantesSlides */
+/** @var array<int, array{src: string, alt: string, titulo: string, caption: string}> $entornoSlides */
+/** @var array<int, array{encabezado: string, items: array<int, array{pdfSrc: string, canvasId: string, label: string}>}> $concursoGrupos */
+/** @var array<int, array{encabezado: string, items: array<int, array{pdfSrc: string, canvasId: string, label: string}>}> $convocatoriaGrupos */
+/** @var array<int, array{src: string, alt: string}> $mejoresEvaluados */
+/** @var array<int, array{src: string, nombre: string}> $docentes */
+/** @var array<int, array{titulo: string, descripcion: string, slides: array<int, array<int, string>>}> $infraestructura */
+/** @var array<int, array{enlace: string, label: string}> $ssoBotones */
+/** @var array<int, array<int, string>> $ssoPausas */
+/** @var array<int, array<int, string>> $ssoSimulacros */
+
+$kicker = $kicker ?? '';
+$tabs = $tabs ?? [];
+$procesoSeleccion = $procesoSeleccion ?? [];
+$vacantesSlides = $vacantesSlides ?? [];
+$entornoSlides = $entornoSlides ?? [];
+$concursoGrupos = $concursoGrupos ?? [];
+$convocatoriaGrupos = $convocatoriaGrupos ?? [];
+$mejoresEvaluados = $mejoresEvaluados ?? [];
+$docentes = $docentes ?? [];
+$infraestructura = $infraestructura ?? [];
+$ssoBotones = $ssoBotones ?? [];
+$ssoPausas = $ssoPausas ?? [];
+$ssoSimulacros  = $ssoSimulacros  ?? [];
+
 // MVC SubMenu - Talento Humano
 // Renderiza las 6 pestañas, los modales legacy (BS4) y el visor de PDF (pdf.js).
 

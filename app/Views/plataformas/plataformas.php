@@ -4,6 +4,14 @@ declare(strict_types=1);
 
 // MVC Institución - Plataformas Instituto Superarse
 
+/** @var string $kicker */
+/** @var string $title */
+/** @var array<int, array{enlace: string, imagen: string, alt: string}> $plataformas */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$plataformas = $plataformas ?? [];
+
 $escape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 
 ob_start();
@@ -20,7 +28,7 @@ ob_start();
             <div class="plataformas-grid">
                 <?php foreach ($plataformas as $item): ?>
                     <div class="plataforma-item">
-                        <a href="<?= $escape($item['enlace']) ?>" target="_blank" rel="noopener">
+                        <a href="<?= $escape($item['enlace']) ?>" target="_blank" rel="noopener noreferrer">
                             <img
                                 class="img-plataformas"
                                 src="<?= $escape($item['imagen']) ?>"

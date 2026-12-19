@@ -7,13 +7,18 @@
 
     // 1. ESTRUCTURA DE OBJETOS CON FECHAS DE VIGENCIA
     var todasLasPublicaciones = [
-       
-       //N
+  //N2
+      {
+        src: APP.asset("assets/img/content/noticias/noticiasheader/Banner_wiwa.jpg"),
+        inicio: "2026-12-19",
+        fin: "2026-13-12" // ACTIVO HOY
+      },  
+       //N2
       {
         src: APP.asset("assets/img/content/noticias/noticiasheader/Banner_2.png"),
         inicio: "2026-06-12",
         fin: "2027-04-01" // ACTIVO HOY
-      },    
+      },  
      //N1
      {
         src: APP.asset("assets/img/content/noticias/noticiasheader/Banner_1.png"),

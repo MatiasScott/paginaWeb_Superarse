@@ -1,3 +1,4 @@
+
 var footerData = {
     // Enlace flotante de WhatsApp
     whatsapp: {
@@ -12,7 +13,7 @@ var footerData = {
     },
     // Contenido de la primera columna
     info: {
-        logo: APP.asset("assets/img/content/logo/superarse_gris.png"),
+        logo: obtenerLogoFooter(),
         descripcion: "#",
         redes: [
             { enlace: "https://twitter.com/superarse1", icono: "fab fa-twitter" },

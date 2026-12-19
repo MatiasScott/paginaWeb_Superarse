@@ -1,6 +1,16 @@
 <?php
 
 declare(strict_types=1);
+/** @var string $kicker */
+/** @var string $title */
+/** @var array<int, array{imagen: string, carrera: string, descripcion: string}> $carrusel */
+/** @var array<int, array{id: string, nombre: string, texto: string}> $modalidades */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$carrusel = $carrusel ?? [];
+$modalidades = $modalidades ?? [];
+
 
 // MVC Institution - Prácticas
 $headerText = 'Instituto Superior Tecnológico Superarse';

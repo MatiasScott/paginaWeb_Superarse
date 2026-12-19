@@ -2,6 +2,15 @@
 
 declare(strict_types=1);
 
+/** @var string $kicker */
+/** @var string $title */
+/** @var array<int, array{imagen: string, titulo: string, descripcion: string}> $carrusel */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$carrusel = $carrusel ?? [];
+
+
 // MVC Institución - Presencia en la Comunidad
 
 $bootstrap5Css = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css';

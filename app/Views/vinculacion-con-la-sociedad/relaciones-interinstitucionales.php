@@ -1,6 +1,20 @@
 <?php
 
 declare(strict_types=1);
+/** @var string $kicker */
+/** @var string $title */
+/** @var array<int, array{imagen: string, alt: string}> $carrusel */
+/** @var array<int, array{url: string, alt: string}> $conveniosInstituciones */
+/** @var array<int, array{url: string, alt: string}> $conveniosEmpresas */
+/** @var array<int, array{url: string, alt: string}> $conveniosRedes */
+
+$kicker = $kicker ?? '';
+$title = $title ?? '';
+$carrusel = $carrusel ?? [];
+$conveniosInstituciones = $conveniosInstituciones ?? [];
+$conveniosEmpresas = $conveniosEmpresas ?? [];
+$conveniosRedes = $conveniosRedes ?? [];
+
 
 // MVC Institution - Relaciones Interinstitucionales
 
